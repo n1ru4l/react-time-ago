@@ -9,7 +9,7 @@
 
 A component for updating the format of a date based on the elapsed time.
 The formatter is pluggable and extensible.
-By default it will use `now`, `X minute(s) ago`, `X hour(s) ago` and `X day(s) ago`.
+By default it will use `now` (for dates less than two minutes old), `Xm ago`, `Xh ago` and `Xd ago`.
 It uses the renderProp pattern to give you full control over how stuff is rendered.
 Internally it uses [`zen-observable`](https://github.com/zenparsing/zen-observable).
 
